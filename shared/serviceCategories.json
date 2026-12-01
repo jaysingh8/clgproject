@@ -1,0 +1,42 @@
+[
+  {
+    "value": "photographer",
+    "label": "Photographer",
+    "eventBooking": true,
+    "instantBooking": true,
+    "combinedEventBooking": true,
+    "pairsWith": ["videographer", "editor"]
+  },
+  {
+    "value": "videographer",
+    "label": "Videographer",
+    "eventBooking": true,
+    "instantBooking": true,
+    "combinedEventBooking": true,
+    "pairsWith": ["photographer"]
+  },
+  {
+    "value": "editor",
+    "label": "Video Editor",
+    "editingProjects": true,
+    "pairsWith": ["photographer"]
+  },
+  {
+    "value": "makeup-artist",
+    "label": "Makeup Artist",
+    "eventBooking": true,
+    "instantBooking": true
+  },
+  {
+    "value": "event-decorator",
+    "label": "Event Decorator",
+    "eventBooking": true,
+    "instantBooking": true
+  },
+  {
+    "value": "event-planner",
+    "label": "Event Planner",
+    "eventBooking": true,
+    "instantBooking": true
+  }
+]
